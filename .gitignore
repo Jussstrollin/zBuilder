@@ -1,0 +1,6 @@
+zig-out/
+zig-pkg/
+test.sh
+zBuild
+zBuilder.log
+.zig-cache

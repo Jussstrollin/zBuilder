@@ -1,0 +1,25 @@
+.{
+    .name = .zBuilder,
+    .version = "0.0.1",
+    .dependencies = .{
+        .logger = .{
+            .url = "git+https://github.com/Jussstrollin/zLogger?ref=0.2.2#689280a87bc998847d259bad3be3c4f2f15651f6",
+            .hash = "logger-0.2.2-WvDqMFtuAACk8CEvHkjM4GVoPc1LFbGmDFtLRsA1jAvo",
+        },
+        .argparser = .{
+            .url = "git+https://github.com/Jussstrollin/zArgParser?ref=0.2.1#71b130abb7502f2941eebd50162da75bf6e8de33",
+            .hash = "argparser-0.2.1-FEvFY55EAADRXu0b48VQ_BnWpwIxFCOYyIwVgLwLQCMn",
+        },
+        .zshell = .{
+            .url = "git+https://github.com/Jussstrollin/zShell?ref=0.3.0#b5ea6f6af729ea1452e70b9b70d98a6f2b0dd819",
+            .hash = "zshell-0.3.0-oJGR1AJUAAA3FnlTp_OSz77J1kzVJLw5szsK5EJZLEft",
+        },
+    },
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xdc441b9a213d588a,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src/main.zig",
+    },
+}
