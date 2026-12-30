@@ -8,7 +8,9 @@ An automatic build that watches files from directories of your choice in your pr
     what commands to run, whether to build or run or test, you only need to worry about running and testing
     this tool has the build part covered!
 
-*NOTE: run at project root as it will produce a zBuilder.log where warnings/errors is logged*
+# Note
+ - run at project root as it will produce a zBuilder.log where warnings/errors is logged
+ - currently only supports linux.
 
 # Usage
 
