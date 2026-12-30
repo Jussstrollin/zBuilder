@@ -65,6 +65,8 @@ Requires Zig 0.17.x (see your `zig version`).
 
 ``` bash
 zig build           # binary at zig-out/bin/zBuild
+# or
+zig build -Doptimize=ReleaseSafe
 zig build test      # runs the stupid tests
 ```
 
